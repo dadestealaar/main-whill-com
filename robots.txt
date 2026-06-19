@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dadestealaar.github.io/main-whill-com/sitemap.xml
